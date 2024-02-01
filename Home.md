@@ -9,9 +9,9 @@ Newsmast is built on Mastodon’s open-source platform, bringing together key co
 ## Communities
 
 ### If it matters to you, it matters to us.
-Our Communities pool knowledge. Tackle big issues. Make surprising connections.
-Our team curates content using hashtags, follows, filters and mutes. The result is an exciting Community debate on the topics that matter to you.
-Over 60 hand-built Communities covering everything from Activism to Academia, Breaking News to Biodiversity, Climate Change to Creative Arts.
+Our Communities pool knowledge. Tackle big issues. Make surprising connections. Our team curates content using hashtags, follows, filters and mutes. The result is an exciting Community debate on the topics that matter to you. Over 60 hand-built Communities covering everything from Activism to Academia, Breaking News to Biodiversity, Climate Change to Creative Arts.
+
+By implementing Newsmast’s community API you’ll enable your users to discover a curated section of news content from diverse sources and timelines, directly within your own application. Users will be provided with a richer and more dynamic timeline, encouraging higher engagement and user retention. 
 
 ## Getting Started
 All public endpoints comply to the standard Mastodon REST API using HTTP GET requests, there are currently limited plans for accessing authenticated POST requests.
