@@ -21,7 +21,7 @@ All public endpoints comply to the standard Mastodon REST API using HTTP GET req
 
 ## Your Feedback Matters
 
-As we continue to enhance Mammoth, your feedback is invaluable. We're committed to providing an outstanding Mastodon experience, and your input helps shape the future of our platform.
+As we continue to enhance the Newsmast experience, your feedback is invaluable. We're committed to providing an outstanding Mastodon experience, and your input helps shape the future of our platform.
 
 ## Join Us Today!
 
