@@ -1,4 +1,4 @@
-# Welcome to mammoth - Your Gateway to Newsmast's Mastodon Community!
+# Your Gateway to Newsmast's Mastodon Community!
 
 ## About Newsmast
 
