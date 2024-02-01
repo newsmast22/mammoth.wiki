@@ -19,7 +19,7 @@ All public endpoints comply to the standard Mastodon REST API using HTTP GET req
 1. Choose an endpoint from https://github.com/newsmast22/mammoth/wiki/Endpoints
 2. Choose your prefered coding syntax for making requests (examples provided below for common code)
 
-# Javascript Fetch
+### Javascript Fetch
 ```
 var requestOptions = {
   method: 'GET',
