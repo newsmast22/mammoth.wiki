@@ -25,6 +25,6 @@ As we continue to enhance the Newsmast experience, your feedback is invaluable. 
 
 ## Join Us Today!
 
-Experience the Newsmast Mastodon community like never before. Join MaMouth today and be a part of a dynamic, engaging, and welcoming space.
+Experience the Newsmast Mastodon community like never before. Collaborate today and be a part of a dynamic, engaging, and welcoming space.
 
 Happy connecting!
