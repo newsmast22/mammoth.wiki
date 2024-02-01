@@ -15,14 +15,82 @@ These instructions guide you on how to interrogate the Newsmast Mastodon API for
 
 5. **API Request Example:**
 
-     ```cURL
-     curl --location 'https://backend.newsmast.org/api/v1/timelines/newsmast/public/all_communities?exclude_replies=true'
-     ```
+### Javascript Fetch
+```
+var requestOptions = {
+  method: 'GET',
+  redirect: 'follow'
+};
 
-     ```cURL
-     insert example
-     # Process and use the data in your project
-     ```
+fetch("https://backend.newsmast.org/api/v1/timelines/newsmast/public/all_communities?exclude_replies=true", requestOptions)
+  .then(response => response.text())
+  .then(result => console.log(result))
+  .catch(error => console.log('error', error));
+```
+
+### Python http.client
+```
+import http.client
+
+conn = http.client.HTTPSConnection("backend.newsmast.org")
+payload = ''
+headers = {}
+conn.request("GET", "/api/v1/timelines/newsmast/public/all_communities?exclude_replies=true", payload, headers)
+res = conn.getresponse()
+data = res.read()
+print(data.decode("utf-8"))
+```
+
+### NodeJs Axios
+```
+const axios = require('axios');
+
+let config = {
+  method: 'get',
+  maxBodyLength: Infinity,
+  url: 'https://backend.newsmast.org/api/v1/timelines/newsmast/public/all_communities?exclude_replies=true',
+  headers: { }
+};
+
+axios.request(config)
+.then((response) => {
+  console.log(JSON.stringify(response.data));
+})
+.catch((error) => {
+  console.log(error);
+});
+```
+
+### cURL
+```
+curl --location 'https://backend.newsmast.org/api/v1/timelines/newsmast/public/all_communities?exclude_replies=true'
+```
+
+### PHP cURL
+```
+<?php
+
+$curl = curl_init();
+
+curl_setopt_array($curl, array(
+    CURLOPT_URL => 'https://backend.newsmast.org/api/v1/timelines/newsmast/public/all_communities?exclude_replies=true',
+    CURLOPT_RETURNTRANSFER => true,
+    CURLOPT_ENCODING => '',
+    CURLOPT_MAXREDIRS => 10,
+    CURLOPT_TIMEOUT => 30,
+    CURLOPT_FOLLOWLOCATION => false,
+    CURLOPT_HTTP_VERSION => CURL_HTTP_VERSION_1_1,
+    CURLOPT_CUSTOMREQUEST => 'GET',
+));
+
+$response = curl_exec($curl);
+
+curl_close($curl);
+echo $response;
+
+```
+
+
 
 6. **Testing:**
    - Test your API integration to ensure it fetches data as expected. Handle errors gracefully and consider implementing retries if necessary.
