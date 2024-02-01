@@ -14,11 +14,24 @@ Our team curates content using hashtags, follows, filters and mutes. The result 
 Over 60 hand-built Communities covering everything from Activism to Academia, Breaking News to Biodiversity, Climate Change to Creative Arts.
 
 ## Getting Started
+All public endpoints comply to the standard Mastodon REST API using HTTP GET requests, there are currently limited plans for accessing authenticated POST requests.
 
-1. 
-2. 
-3. 
-4. 
+1. Choose an endpoint from https://github.com/newsmast22/mammoth/wiki/Endpoints
+2. Choose your prefered coding syntax for making requests (examples provided below for common code)
+
+# Javascript Fetch
+```
+var requestOptions = {
+  method: 'GET',
+  redirect: 'follow'
+};
+
+fetch("https://backend.newsmast.org/api/v1/timelines/newsmast/public/all_communities?exclude_replies=true", requestOptions)
+  .then(response => response.text())
+  .then(result => console.log(result))
+  .catch(error => console.log('error', error));
+```
+
 ## Your Feedback Matters
 
 As we continue to enhance Mammoth, your feedback is invaluable. We're committed to providing an outstanding Mastodon experience, and your input helps shape the future of our platform.
