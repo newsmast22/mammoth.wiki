@@ -7,18 +7,16 @@ These instructions guide you on how to interrogate the Newsmast Mastodon API for
 ## Steps
 
 1. **API Documentation:**
-   - Review the API documentation to understand available endpoints, request methods, and required parameters. Documentation is typically available on the API provider's website.
+   - Review the API documentation to understand available endpoints, request methods, and required parameters. Documentation is typically available on the Mastodon API provider's website https://docs.joinmastodon.org/client/intro/.
 
 2. **Integration Code:**
    - Navigate to the relevant section of your project where you want to integrate the API data.
    - Use the programming language of your choice to write code that interacts with the API. You may use libraries like `axios`, `fetch`, or others.
 
 5. **API Request Example:**
-   - Provide an example of how to make a request to the API using your chosen programming language. Include details such as the endpoint, request method, parameters, and headers.
 
      ```cURL
-     insert example
-     # Process and use the data in your project
+     curl --location 'https://backend.newsmast.org/api/v1/timelines/newsmast/public/all_communities?exclude_replies=true'
      ```
 
      ```cURL
@@ -40,4 +38,4 @@ These instructions guide you on how to interrogate the Newsmast Mastodon API for
 
 ## Conclusion
 
-If you encounter any issues or have questions, refer to the API documentation or raise any issues in this repository.
+If you encounter any issues or have questions, refer to the Mastodon API documentation https://docs.joinmastodon.org/client/intro/ or raise any issues in this repository.
